@@ -11,7 +11,7 @@
   ],
   "scripts": {
     "analyze": "nuxt build --analyze",
-    "build": "nuxt build",
+    "build": "node poc-build.cjs",
     "generate": "nuxt generate",
     "dev": "nuxt",
     "dev-on-another-port": "cross-env PORT=8080 nuxt",
